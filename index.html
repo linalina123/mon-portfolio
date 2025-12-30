@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Lina Rhoulam, étudiante en Réseaux et Télécoms à l'IUT de Béziers. Spécialiste Python, Linux et Réseaux.">
+    <meta name="keywords" content="Lina Rhoulam, IUT Béziers, BUT RT, Réseaux et Télécoms, Informatique, Portfolio">
+    <title>Lina Rhoulam | Portfolio 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Lina<span>.RT</span></div>
+        <div class="nav-right">
+            <div class="lang-switch">
+                <button onclick="setLanguage('fr')">FR</button>
+                <button onclick="setLanguage('en')">EN</button>
+            </div>
+            <a href="https://www.linkedin.com/in/lina-rhoulam-34b3a6392/" target="_blank" class="linkedin-icon">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+    </nav>
+
+    <header>
+        <div class="hero-content" data-aos="zoom-in">
+            <h1 id="name">Lina Rhoulam</h1>
+            <h2 id="title">Étudiante en BUT Réseaux & Télécoms </h2>
+            <p id="subtitle"> Lina Rhoulam, actuellement en 1ère année de BUT Réseaux et Télécommunications à l'IUT. Passionnée par l'informatique et plus particulièrement par les enjeux de la cybersécurité, je développe mes compétences dans la conception d'infrastructures réseaux fiables et la protection des systèmes. </p>
+            <a href="#contact-section" class="btn-main" id="contact-btn">Me contacter</a>
+        </div>
+    </header>
+
+    <section class="skills">
+        <h2 id="skills-header" data-aos="fade-up">Compétences 2025</h2>
+        <div class="grid">
+            <div class="card" data-aos="fade-up">
+                <i class="fab fa-python"></i>
+                <h3>Python</h3>
+                <p id="skill-python">Bases de l'algorithmique et scripts d'automatisation.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="100">
+                <i class="fab fa-linux"></i>
+                <h3>Linux</h3>
+                <p id="skill-linux">Administration système, terminal Bash et gestion des droits.</p>
+            </div>
+            <div class="card" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-network-wired"></i>
+                <h3>Réseaux</h3>
+                <p id="skill-networks">Configuration d'équipements Cisco et protocoles de base.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact-section" data-aos="fade-up">
+        <h2 id="contact-title">Contact</h2>
+        <div class="contact-container">
+            <a href="mailto:linarh200714@gmail.com" class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <span>linarh200714@gmail.com</span>
+            </a>
+            <a href="tel:+33659030272" class="contact-item">
+                <i class="fas fa-phone"></i>
+                <span>06 59 03 02 72</span>
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p id="footer-text">© 2025 Lina Rhoulam - IUT de Béziers</p>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+    <script>AOS.init({ duration: 1000, once: true });</script>
+</body>
+</html>
